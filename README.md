@@ -1,3 +1,9 @@
+# Nivaran AI – Support Ticket Triage Bot
+
+🚀 **Live Demo:** [Click here to try Nivaran AI](https://ticket-triage-bot.ai.studio/)
+
+An AI-powered support ticket triage application built using Gemini API and prompt engineering.
+
 # Support Ticket Triage Bot
 
 A full-stack AI customer support ticket classification dashboard built with **React**, **Node.js (Express)**, **Recharts**, and the **Google Gemini API** (`@google/genai`). Designed to demonstrate structured JSON outputs, automated support routing, analytics visualization, and **Zero-Shot vs. Few-Shot prompt engineering**.
