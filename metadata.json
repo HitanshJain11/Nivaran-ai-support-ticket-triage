@@ -1,0 +1,8 @@
+{
+  "name": "Support Ticket Triage Bot",
+  "description": "Full-stack AI customer support ticket classification dashboard demonstrating structured JSON output, ticket analytics, and zero-shot vs few-shot prompt engineering with the Gemini API.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
